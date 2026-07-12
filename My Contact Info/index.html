@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Contact Info</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <h1>My Contact Info</h1>
+
+        <form id="contact-form" action="confirm.html" method="get" novalidate>
+
+            <div class="form-row">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" autofocus>
+                <span id="name-error" class="error"></span>
+            </div>
+
+            <div class="form-row">
+                <label for="email">E-Mail:</label>
+                <input type="email" id="email" name="email">
+                <span id="email-error" class="error"></span>
+            </div>
+
+            <div class="form-row">
+                <label for="phone">Mobile phone:</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="nnn-nnn-nnnn"
+                    title="Enter a phone number in the format nnn-nnn-nnnn"
+                >
+                <span id="phone-error" class="error"></span>
+            </div>
+
+            <div class="form-row">
+                <label for="zip">ZIP Code:</label>
+                <input
+                    type="text"
+                    id="zip"
+                    name="zip"
+                    placeholder="nnnnn"
+                    title="Enter a 5-digit ZIP code"
+                >
+                <span id="zip-error" class="error"></span>
+            </div>
+
+            <div class="form-row">
+                <label for="birth-date">Date of Birth:</label>
+                <input type="date" id="birth-date" name="birth-date">
+                <span id="birth-error" class="error"></span>
+            </div>
+
+            <div class="buttons">
+                <button type="submit">Save</button>
+                <button type="reset">Reset</button>
+            </div>
+
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
